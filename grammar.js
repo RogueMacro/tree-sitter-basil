@@ -42,8 +42,17 @@ export default grammar({
     ),
 
     mod_definition: $ => seq(
+      optional($.attribute),
       "mod",
       $.identifier,
+      optional(seq(
+        ":",
+        $.type,
+      )),
+      optional(seq(
+        "=",
+        $.identifier
+      )),
       ";"
     ),
 
@@ -51,6 +60,16 @@ export default grammar({
       "use",
       $.path,
       ";"
+    ),
+
+    attribute: $ => seq(
+      $.at_sign,
+      choice(
+        "os"
+      ),
+      "(",
+      $.identifier,
+      ")"
     ),
 
     impl_definition: $ => seq(
@@ -332,5 +351,7 @@ export default grammar({
       ),
       '"'
     ),
+
+    at_sign: $ => '@',
   }
 });

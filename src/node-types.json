@@ -19,6 +19,25 @@
     }
   },
   {
+    "type": "attribute",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "at_sign",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "binary_expression",
     "named": true,
     "fields": {},
@@ -489,11 +508,19 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
         {
+          "type": "attribute",
+          "named": true
+        },
+        {
           "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "type",
           "named": true
         }
       ]
@@ -884,6 +911,10 @@
     "named": false
   },
   {
+    "type": "at_sign",
+    "named": true
+  },
+  {
     "type": "else",
     "named": false
   },
@@ -930,6 +961,10 @@
   {
     "type": "num_type_specifier",
     "named": true
+  },
+  {
+    "type": "os",
+    "named": false
   },
   {
     "type": "package",

@@ -28,6 +28,8 @@
 (package_definition (identifier) @module)
 (mod_definition (identifier) @module)
 
+(attribute) @attribute
+
 (num_const) @number
 
 (boolean) @boolean
